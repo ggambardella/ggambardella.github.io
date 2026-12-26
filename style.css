@@ -13,7 +13,7 @@
   --cool: #7fd4ff;     /* data */
   --violet: #b59cff;
   --green: #8be0a4;
-  --hot-a: rgba(255, 157, 92, .12);
+  --hot-a: rgba(91, 140, 255, .12);
   --cool-a: rgba(127, 212, 255, .10);
 
   --display: "Space Grotesk", system-ui, sans-serif;
@@ -92,7 +92,7 @@ em { font-style: normal; color: var(--hot); }
   border-bottom: 1px solid var(--line);
   background:
     radial-gradient(1000px 520px at 78% 40%, rgba(127, 212, 255, .07), transparent 60%),
-    radial-gradient(700px 400px at 10% 90%, rgba(255, 157, 92, .05), transparent 60%);
+    radial-gradient(700px 400px at 10% 90%, rgba(91, 140, 255, .05), transparent 60%);
 }
 #field { position: absolute; inset: 0; width: 100%; height: 100%; cursor: crosshair; }
 .hero-grid {
@@ -172,7 +172,7 @@ h1 {
 }
 .btn:hover { color: var(--ink); border-color: var(--cool); background: var(--cool-a); }
 .btn.primary { color: var(--bg); background: var(--hot); border-color: var(--hot); font-weight: 500; }
-.btn.primary:hover { background: #ffb380; color: var(--bg); }
+.btn.primary:hover { background: #84a9ff; color: var(--bg); }
 
 /* portrait: framed like a detector cut-out */
 .portrait-card { margin: 0; justify-self: end; width: min(100%, 290px); }
@@ -200,7 +200,7 @@ h1 {
 .orbit {
   position: absolute; inset: -22px;
   border-radius: 50%;
-  border: 1px dashed rgba(255, 157, 92, .45);
+  border: 1px dashed rgba(91, 140, 255, .45);
   animation: orbit 40s linear infinite;
   pointer-events: none;
 }
@@ -425,9 +425,9 @@ h1 {
 .mail {
   font: 500 clamp(1.3rem, 3.4vw, 2.2rem)/1.2 var(--display);
   letter-spacing: -.02em;
-  background: linear-gradient(90deg, var(--hot), #ffc79e);
+  background: linear-gradient(90deg, var(--hot), #bdd1ff);
   -webkit-background-clip: text; background-clip: text; color: transparent;
-  border-bottom: 1px solid rgba(255, 157, 92, .35);
+  border-bottom: 1px solid rgba(91, 140, 255, .35);
 }
 .mail:hover { border-color: var(--hot); }
 .copy {
