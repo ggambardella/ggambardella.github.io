@@ -260,8 +260,8 @@
       [0.40,  85, 130, 205, 0.32],
       [0.62, 150, 200, 245, 0.62],
       [0.80, 225, 238, 255, 0.88],
-      [0.92, 255, 214, 170, 0.95],
-      [1.00, 255, 246, 232, 1.00]];
+      [0.92, 165, 192, 255, 0.95],
+      [1.00, 239, 244, 255, 1.00]];
     const dmax = CM / DQ;
     for (let i = 0; i < CM; i++) {
       const d = i / DQ, t = Math.log1p(d * 3) / Math.log1p(dmax * 3);
@@ -344,9 +344,9 @@
         nh++;
         const R = (14 + 16 * Math.sqrt(n.m)) * (0.6 + 0.4 * h);
         const g = ctx.createRadialGradient(n.x, n.y, 0, n.x, n.y, R);
-        g.addColorStop(0, `rgba(255,157,92,${0.42 * h})`);
-        g.addColorStop(0.45, `rgba(255,157,92,${0.12 * h})`);
-        g.addColorStop(1, "rgba(255,157,92,0)");
+        g.addColorStop(0, `rgba(91,140,255,${0.42 * h})`);
+        g.addColorStop(0.45, `rgba(91,140,255,${0.12 * h})`);
+        g.addColorStop(1, "rgba(91,140,255,0)");
         ctx.fillStyle = g;
         ctx.beginPath(); ctx.arc(n.x, n.y, R, 0, 6.2832); ctx.fill();
       }
@@ -364,7 +364,7 @@
     // cursor marker
     if (cursor.on || usingGhost) {
       ctx.lineWidth = 1; ctx.lineCap = "butt";
-      ctx.strokeStyle = `rgba(255,157,92,${cursor.on ? 0.35 : 0.15})`;
+      ctx.strokeStyle = `rgba(91,140,255,${cursor.on ? 0.35 : 0.15})`;
       ctx.setLineDash([2, 6]);
       ctx.beginPath(); ctx.arc(cx, cy, RI * 0.82, 0, 6.2832); ctx.stroke();
       ctx.setLineDash([]);
@@ -401,9 +401,9 @@
       // smooth, warm elliptical
       ctx.scale(1, 0.7);
       const g = ctx.createRadialGradient(0, 0, 0, 0, 0, size * 1.9);
-      g.addColorStop(0, `rgba(255,236,214,${0.95 * a})`);
-      g.addColorStop(0.3, `rgba(255,190,140,${0.45 * a})`);
-      g.addColorStop(1, "rgba(255,157,92,0)");
+      g.addColorStop(0, `rgba(230,238,255,${0.95 * a})`);
+      g.addColorStop(0.3, `rgba(140,174,255,${0.45 * a})`);
+      g.addColorStop(1, "rgba(91,140,255,0)");
       ctx.fillStyle = g;
       ctx.beginPath(); ctx.arc(0, 0, size * 1.9, 0, 6.2832); ctx.fill();
     }
@@ -546,12 +546,12 @@
     ctx.stroke();
 
     // shell
-    ctx.fillStyle = "rgba(255,157,92,0.05)";
+    ctx.fillStyle = "rgba(91,140,255,0.05)";
     ctx.beginPath();
     ctx.arc(probe.x, probe.y, R + band, 0, 6.2832);
     ctx.arc(probe.x, probe.y, R - band, 0, 6.2832, true);
     ctx.fill();
-    ctx.strokeStyle = "rgba(255,157,92,0.55)";
+    ctx.strokeStyle = "rgba(91,140,255,0.55)";
     ctx.setLineDash([3, 5]);
     ctx.beginPath(); ctx.arc(probe.x, probe.y, R, 0, 6.2832); ctx.stroke();
     ctx.setLineDash([]);
@@ -565,14 +565,14 @@
     }
 
     // centre crosshair + radius label
-    ctx.strokeStyle = "rgba(255,157,92,0.9)";
+    ctx.strokeStyle = "rgba(91,140,255,0.9)";
     ctx.beginPath();
     ctx.moveTo(probe.x - 6, probe.y); ctx.lineTo(probe.x + 6, probe.y);
     ctx.moveTo(probe.x, probe.y - 6); ctx.lineTo(probe.x, probe.y + 6);
     ctx.stroke();
-    ctx.strokeStyle = "rgba(255,157,92,0.35)";
+    ctx.strokeStyle = "rgba(91,140,255,0.35)";
     ctx.beginPath(); ctx.moveTo(probe.x + 8, probe.y); ctx.lineTo(probe.x + R - 2, probe.y); ctx.stroke();
-    ctx.fillStyle = "rgba(255,157,92,0.85)";
+    ctx.fillStyle = "rgba(91,140,255,0.85)";
     ctx.font = "10px JetBrains Mono, monospace";
     ctx.fillText("r ≈ " + BAO + " h⁻¹Mpc", probe.x + 14, probe.y - 6);
 
